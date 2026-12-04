@@ -76,3 +76,4 @@ fecha,clave,tipo_cambio,nombre_proyecto,tipo_proyecto,tipo_tecnologia,estado_pro
 2026-12-03,fbd4f8257536,cambio_estado,GD EL OBLIGADO III,Generacion Distribuida,SOLAR,EN OPERACIÓN,CÓRDOBA,SAN PELAYO,0.96,0.0,PRUEBAS,EN OPERACIÓN
 2026-12-03,fbd4f8257536,cambio_fecha,GD EL OBLIGADO III,Generacion Distribuida,SOLAR,EN OPERACIÓN,CÓRDOBA,SAN PELAYO,0.96,0.0,2026-11-27,2026-11-28
 2026-12-03,fbd4f8257536#2,retirado,GD EL OBLIGADO III,Generacion Distribuida,SOLAR,EN OPERACIÓN,CÓRDOBA,SAN PELAYO,0.96,-0.96,EN OPERACIÓN,
+2026-12-04,b436193ec2f9,cambio_mw,ALMA II,Generacion Centralizada,SOLAR,EN OPERACIÓN,ARAUCA,ARAUCA,10.2,0.3999999999999986,9.8,10.2
