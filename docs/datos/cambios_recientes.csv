@@ -84,3 +84,5 @@ fecha,clave,tipo_cambio,nombre_proyecto,tipo_proyecto,tipo_tecnologia,estado_pro
 2026-12-06,9f46ef4d8d8d,nuevo,GD NAOS VI,Generacion Distribuida,SOLAR,PRUEBAS,CAUCA,PATÍA,0.99,0.99,,PRUEBAS
 2026-12-06,a0301b67219e,nuevo,AUTOG EL COPEY,AGGE,SOLAR,EN OPERACIÓN,CESAR,EL COPEY,6.6,6.6,,EN OPERACIÓN
 2026-12-06,b436193ec2f9,cambio_mw,ALMA II,Generacion Centralizada,SOLAR,EN OPERACIÓN,ARAUCA,ARAUCA,11.2,1.0,10.2,11.2
+2026-12-07,14a0bd2a4e11,nuevo,GD EL OBLIGADO I,Generacion Distribuida,SOLAR,EN OPERACIÓN,CÓRDOBA,SAN PELAYO,0.96,0.96,,EN OPERACIÓN
+2026-12-07,61d2ac81b25a,retirado,GD EVOLTI I,Generacion Distribuida,SOLAR,PRUEBAS,CAUCA,PATÍA,0.99,-0.99,PRUEBAS,
