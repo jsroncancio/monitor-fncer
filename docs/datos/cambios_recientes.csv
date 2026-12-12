@@ -1,9 +1,4 @@
 fecha,clave,tipo_cambio,nombre_proyecto,tipo_proyecto,tipo_tecnologia,estado_proyecto,departamento,municipio,capacidad_mw,delta_mw,valor_anterior,valor_nuevo
-2026-11-12,206d6f4121da,cambio_estado,GD LA GENERALA I,Generacion Distribuida,SOLAR,EN OPERACIÓN,VALLE DEL CAUCA,FLORIDA,0.99,0.0,PRUEBAS,EN OPERACIÓN
-2026-11-12,206d6f4121da,cambio_fecha,GD LA GENERALA I,Generacion Distribuida,SOLAR,EN OPERACIÓN,VALLE DEL CAUCA,FLORIDA,0.99,0.0,2026-10-22,2026-11-10
-2026-11-12,35c6a47e19fa,cambio_estado,GD TUTA I,Generacion Distribuida,SOLAR,EN OPERACIÓN,BOYACÁ,TUTA,0.99,0.0,PRUEBAS,EN OPERACIÓN
-2026-11-12,35c6a47e19fa,cambio_fecha,GD TUTA I,Generacion Distribuida,SOLAR,EN OPERACIÓN,BOYACÁ,TUTA,0.99,0.0,2026-10-30,2026-11-10
-2026-11-12,fe8cdc8ebd21,nuevo,GD PHOENIX,Generacion Distribuida,SOLAR,PRUEBAS,NORTE DE SANTANDER,SAN CAYETANO,0.9,0.9,,PRUEBAS
 2026-11-14,072f9d37db37,cambio_estado,GD EL TRIUNFO,Generacion Distribuida,SOLAR,EN OPERACIÓN,CASANARE,YOPAL,0.99,0.0,PRUEBAS,EN OPERACIÓN
 2026-11-14,072f9d37db37,cambio_fecha,GD EL TRIUNFO,Generacion Distribuida,SOLAR,EN OPERACIÓN,CASANARE,YOPAL,0.99,0.0,2026-08-23,2026-11-12
 2026-11-14,32bb0c544f79,cambio_estado,GD MARIANGEL,Generacion Distribuida,SOLAR,EN OPERACIÓN,CASANARE,YOPAL,0.99,0.0,PRUEBAS,EN OPERACIÓN
@@ -83,3 +78,4 @@ fecha,clave,tipo_cambio,nombre_proyecto,tipo_proyecto,tipo_tecnologia,estado_pro
 2026-12-07,14a0bd2a4e11,nuevo,GD EL OBLIGADO I,Generacion Distribuida,SOLAR,EN OPERACIÓN,CÓRDOBA,SAN PELAYO,0.96,0.96,,EN OPERACIÓN
 2026-12-07,61d2ac81b25a,retirado,GD EVOLTI I,Generacion Distribuida,SOLAR,PRUEBAS,CAUCA,PATÍA,0.99,-0.99,PRUEBAS,
 2026-12-08,61d2ac81b25a,nuevo,GD EVOLTI I,Generacion Distribuida,SOLAR,EN OPERACIÓN,CAUCA,PATÍA,0.99,0.99,,EN OPERACIÓN
+2026-12-12,097125b6af5e,nuevo,GD EL CONGO,Generacion Distribuida,SOLAR,EN OPERACIÓN,ATLÁNTICO,GALAPA,0.9,0.9,,EN OPERACIÓN
