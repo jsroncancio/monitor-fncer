@@ -79,3 +79,7 @@ fecha,clave,tipo_cambio,nombre_proyecto,tipo_proyecto,tipo_tecnologia,estado_pro
 2026-12-07,61d2ac81b25a,retirado,GD EVOLTI I,Generacion Distribuida,SOLAR,PRUEBAS,CAUCA,PATÍA,0.99,-0.99,PRUEBAS,
 2026-12-08,61d2ac81b25a,nuevo,GD EVOLTI I,Generacion Distribuida,SOLAR,EN OPERACIÓN,CAUCA,PATÍA,0.99,0.99,,EN OPERACIÓN
 2026-12-12,097125b6af5e,nuevo,GD EL CONGO,Generacion Distribuida,SOLAR,EN OPERACIÓN,ATLÁNTICO,GALAPA,0.9,0.9,,EN OPERACIÓN
+2026-12-13,7415ac8abda5,cambio_estado,SUAREZ,Generacion Centralizada,SOLAR,EN OPERACIÓN,TOLIMA,SUÁREZ,8.0,0.0,PRUEBAS,EN OPERACIÓN
+2026-12-13,7415ac8abda5,cambio_fecha,SUAREZ,Generacion Centralizada,SOLAR,EN OPERACIÓN,TOLIMA,SUÁREZ,8.0,0.0,2026-07-18,2026-12-11
+2026-12-13,9f0cbeeb8a9c,retirado,GD GRANJA LA RUBIELA,Generacion Distribuida,SOLAR,EN OPERACIÓN,CÓRDOBA,MONTERÍA,0.99,-0.99,EN OPERACIÓN,
+2026-12-13,d3155c5365df,retirado,GD AGRICOLA SUGAR CANE SAS,Generacion Distribuida,SOLAR,PRUEBAS,VALLE DEL CAUCA,GUACARÍ,0.99,-0.99,PRUEBAS,
